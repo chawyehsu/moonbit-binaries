@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "components": [
+    {
+      "name": "toolchain",
+      "file": "moonbit-v1.0.0-rc2+ca74ebe6d-x86_64-pc-windows.zip",
+      "sha256": "013bff21cc02fe9e88136a7fdc0411bdbe5955e40f6a0cb093643fd3d3d849ae"
+    },
+    {
+      "name": "libcore",
+      "file": "moonbit-core-v1.0.0-rc2+ca74ebe6d-universal.zip",
+      "sha256": "bec6d79ccd6a3c70992c0de346d52f9eb85f068e7ffacc0de62db36bd28fcecf"
+    }
+  ]
+}

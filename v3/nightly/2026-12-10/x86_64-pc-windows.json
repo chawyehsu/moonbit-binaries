@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "components": [
+    {
+      "name": "toolchain",
+      "file": "moonbit-nightly-2026-12-10-x86_64-pc-windows.zip",
+      "sha256": "126ccff3d2e411aa96c5b185539cb5c41273854c9660bb32900dbf597ebad4c8"
+    },
+    {
+      "name": "libcore",
+      "file": "moonbit-core-nightly-2026-12-10-universal.zip",
+      "sha256": "79eb8d4c1fcedbea2ffd287bf30380bc1fef2aa7781e9fe990517cf19096ee42"
+    }
+  ]
+}

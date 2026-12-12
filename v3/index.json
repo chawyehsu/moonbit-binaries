@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "lastModified": "20261211T1055513729Z",
+  "lastModified": "20261212T1111071316Z",
   "channels": [
     {
       "name": "latest",
@@ -8,8 +8,8 @@
     },
     {
       "name": "nightly",
-      "version": "1.0.0-rc2+35cf25e73-nightly",
-      "date": "2026-12-11"
+      "version": "1.0.0-rc2+874944931-nightly",
+      "date": "2026-12-12"
     }
   ]
 }

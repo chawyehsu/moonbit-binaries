@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "components": [
+    {
+      "name": "toolchain",
+      "file": "moonbit-nightly-2026-12-13-aarch64-apple-darwin.tar.gz",
+      "sha256": "29a1788143c78a970f4c85b31fafce83d8a9609c780d0c0a730a1a9a21ce05a3"
+    },
+    {
+      "name": "libcore",
+      "file": "moonbit-core-nightly-2026-12-13-universal.zip",
+      "sha256": "d7a12a97e4f980687e01d9bed927ac0c163eca4b72dcae262d92e2a0e0f76205"
+    }
+  ]
+}

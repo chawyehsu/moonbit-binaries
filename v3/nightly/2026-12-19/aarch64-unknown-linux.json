@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "components": [
+    {
+      "name": "toolchain",
+      "file": "moonbit-nightly-2026-12-19-aarch64-unknown-linux.tar.gz",
+      "sha256": "5949e53d7acb68aff4fb0348ad3b097c12a0e94dd17256f99a1031a7145948ef"
+    },
+    {
+      "name": "libcore",
+      "file": "moonbit-core-nightly-2026-12-19-universal.zip",
+      "sha256": "3694fc5f24b58f361f14cb3adb57cfb519fa68d445d5971fb86be05226cc9c81"
+    }
+  ]
+}

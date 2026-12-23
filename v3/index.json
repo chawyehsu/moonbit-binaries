@@ -1,10 +1,10 @@
 {
   "version": 3,
-  "lastModified": "20261222T0241581400Z",
+  "lastModified": "20261223T0600002333Z",
   "channels": [
     {
       "name": "latest",
-      "version": "1.0.0-rc2+ca74ebe6d"
+      "version": "1.0.0-rc3+59b6157b9"
     },
     {
       "name": "nightly",
